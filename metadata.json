@@ -1,0 +1,6 @@
+{
+  "name": "SPARTAK STICKMAN",
+  "description": "Rise of the Gladiator — A 3D Roman gladiator free-for-all survival campaign with 13 levels, stylized stickman combat, intelligent AI, and cinematic storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
